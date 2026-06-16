@@ -2,6 +2,8 @@
 
 A giant button that does dramatic, meaningless things — with a **live global click counter** shared by everyone in the world.
 
+**[Live Demo](https://app.theuselessbutton.workers.dev/)**
+
 ## What is this?
 
 It's a joke app. You press the button. It does something random and dramatic (confetti, screen shake, the button runs away, fake errors). The global counter goes up. Nothing of value is accomplished.
